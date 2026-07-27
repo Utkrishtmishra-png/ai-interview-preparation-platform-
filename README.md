@@ -1,8 +1,5 @@
-# AI-Based Interview Preparation Platform
-
-A Spring Boot REST API for practicing mock interviews. Users register, start a
-mock interview session on a chosen topic/difficulty, answer questions, and get
-instant AI-assisted scoring and feedback (0–10) plus a session summary.
+# AI-Based Interview Preparation Platform.
+An AI-powered Interview Preparation Platform developed using Java, Spring Boot, and MySQL. The application helps users prepare for technical interviews through interactive mock interviews, coding practice, and performance tracking. It features secure user authentication, efficient backend APIs, and a scalable architecture, providing a realistic interview experience while helping users identify strengths and areas for improvement.
 
 ## Tech Stack
 
